@@ -1,7 +1,15 @@
+## Required Configuration
+The following commands and configurations are required:
+
+```bash
+# 1. Enable 'local' storage for container content (**or change storage**)
+# 2. Download Debian LXC template (**or change [default os](https://github.com/stevius10/Proxmox-GitOps/blob/main/base/default.yml#L6)**)
+pveam download local debian-12-standard_12.7-1_amd64.tar.zst && pveam update
+```
+
 ## Recommended Configuration
 The following commands and configurations are recommended:
 
-```bash
 # 1. Apply base system patches and defaults
 bash -c "$(curl -fsSL https://raw.githubusercontent.com/community-scripts/ProxmoxVE/main/tools/pve/post-pve-install.sh)"
 
@@ -14,17 +22,10 @@ bash -c "$(curl -fsSL https://raw.githubusercontent.com/community-scripts/Proxmo
 # 4. Enable system time synchronization
 apt install systemd-timesyncd -y && timedatectl set-ntp true
 
-# 5. Download and register the standard Debian LXC template
-pveam download local debian-12-standard_12.7-1_amd64.tar.zst && pveam update
-
-# 6. Enable 'local' storage for containers (**or change storage**)
-sed -i '/^dir: local/{n;s/^.*content.*/    content images,rootdir,iso,vztmpl,backup/}' /etc/pve/storage.cfg
 ```
 
----
-
 ## Optional Configuration 
-
+The following commands and configurations are optional, used in development accordingly:
 ```bash
 # 1. Creat passthrough mappings
 mkdir -p /etc/pve/virtual-guest/mapping
@@ -42,7 +43,7 @@ apt install -y exfatprogs exfat-fuse
 mkdir -p /mnt/...
 ```
 
-### /etc/fstab Entry for external:
+### /etc/fstab:
 
 ```fstab
 UUID=... /mnt/... exfat noauto,x-systemd.automount,x-systemd.idle-timeout=600,x-systemd.device-timeout=30,noatime,flush,uid=100000,gid=100000,dmask=027,fmask=137,nofail 0 0
