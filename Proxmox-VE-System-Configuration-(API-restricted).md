@@ -3,7 +3,7 @@ The following commands and configurations are required:
 
 ```bash
 # 1. Enable 'local' storage for container content (**or change storage**)
-# 2. Download Debian LXC template (**or change [default os](https://github.com/stevius10/Proxmox-GitOps/blob/main/base/default.yml#L6)**)
+# 2. Download Debian LXC template (**or change in base/default.yml**)
 pveam download local debian-12-standard_12.7-1_amd64.tar.zst && pveam update
 ```
 
