@@ -10,6 +10,7 @@ pveam download local debian-12-standard_12.7-1_amd64.tar.zst && pveam update
 ## Recommended Configuration
 The following commands and configurations are recommended:
 
+```bash
 # 1. Apply base system patches and defaults
 bash -c "$(curl -fsSL https://raw.githubusercontent.com/community-scripts/ProxmoxVE/main/tools/pve/post-pve-install.sh)"
 
@@ -21,7 +22,6 @@ bash -c "$(curl -fsSL https://raw.githubusercontent.com/community-scripts/Proxmo
 
 # 4. Enable system time synchronization
 apt install systemd-timesyncd -y && timedatectl set-ntp true
-
 ```
 
 ## Optional Configuration 
@@ -36,7 +36,7 @@ pveum role add Mapping.Use -privs 'Mapping.Use'
 pveum user token add root@pam git
 pveum aclmod / --token 'root@pam!git' --role Mapping.Use
 
-# 3. Install packages for ExFAT
+# 3. Install packages for exfat
 apt install -y exfatprogs exfat-fuse
 
 # 4. Create mount point for external
