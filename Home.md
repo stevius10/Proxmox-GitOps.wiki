@@ -6,10 +6,11 @@ _see API restrictions_
 The following commands and configurations are required:
 
 ```bash
-# 1. Enable 'local' storage for container content (**or change in config.env**)
-# 2. Download Debian LXC template (**or change in base/default.yml**)
+# Download Debian LXC template (**or change OS in base/default.yml**)
 pveam download local debian-12-standard_12.7-1_amd64.tar.zst && pveam update
 ```
+
+- Ensure your storage is enabled for container content (**set in config.env**)
 
 ## Recommended Configuration
 The following commands and configurations are recommended:
