@@ -31,7 +31,7 @@ apt install systemd-timesyncd -y && timedatectl set-ntp true
 ## Optional Configuration 
 The following commands and configurations are optional, used in development accordingly:
 ```bash
-# 1. Creat passthrough mappings
+# 1. Create passthrough mappings (test, due token restrictions, see libs/bridge)
 mkdir -p /etc/pve/virtual-guest/mapping
 echo 'host-device: /dev/serial/by-...' > /etc/pve/virtual-guest/mapping/....conf
 
