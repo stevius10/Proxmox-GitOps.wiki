@@ -3,7 +3,7 @@ _see API restrictions_
 ***
 
 ## Required Configuration
-The following commands and configurations are required:
+The following commands and configurations are required on Proxmox host:
 
 ```bash
 # Download Debian LXC template (**or change OS in base/default.yml**)
@@ -13,7 +13,7 @@ pveam download local debian-12-standard_12.7-1_amd64.tar.zst && pveam update
 - Ensure your storage is enabled for container content (**set in config.env**)
 
 ## Recommended Configuration
-The following commands and configurations are recommended:
+The following commands and configurations are recommended on Proxmox host:
 
 ```bash
 # 1. Apply base system patches and defaults
