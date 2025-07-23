@@ -1,12 +1,11 @@
-# Proxmox VE System Configuration 
-_see API restrictions_
+# Proxmox VE Host Configuration 
 ***
 
 ## Required Configuration
 The following commands and configurations are required on Proxmox host:
 
 ```bash
-# Download Debian LXC template (**or change OS in base/default.yml**)
+# Download Debian LXC template (or change template in base/default.yml)
 pveam download local debian-12-standard_12.7-1_amd64.tar.zst && pveam update
 ```
 
@@ -16,15 +15,15 @@ pveam download local debian-12-standard_12.7-1_amd64.tar.zst && pveam update
 The following commands and configurations are recommended on Proxmox host:
 
 ```bash
-# 1. Apply base system patches and defaults
+# 1. Apply system defaults
 bash -c "$(curl -fsSL https://raw.githubusercontent.com/community-scripts/ProxmoxVE/main/tools/pve/post-pve-install.sh)"
 
-# 2. Configure regular LXC template updates
+# 2. Configure container updates
 bash -c "$(curl -fsSL https://raw.githubusercontent.com/community-scripts/ProxmoxVE/main/tools/pve/cron-update-lxcs.sh)"
 
-# 3. Clean and configure the repository sources
+# 3. Configure package sources
 bash -c "$(curl -fsSL https://raw.githubusercontent.com/community-scripts/ProxmoxVE/main/tools/pve/update-repo.sh)"
 
-# 4. Enable system time synchronization
+# 4. Enable time synchronization
 apt install systemd-timesyncd -y && timedatectl set-ntp true
 ```
