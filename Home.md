@@ -5,7 +5,7 @@
 The following commands and configurations are required on Proxmox host:
 
 ```bash
-# Download Debian LXC template (or change template in base/default.yml)
+# Download Debian LXC template (or change container template in base/default.yml)
 pveam download local debian-12-standard_12.7-1_amd64.tar.zst && pveam update
 ```
 
