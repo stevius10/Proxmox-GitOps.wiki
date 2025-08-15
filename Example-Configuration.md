@@ -26,7 +26,6 @@
     {
       "host": "192.168.178.100",
       "user": "root@pam",
-      "password": "###",
       "token": "git", // root@pam!git
       "secret": "xxx-xxx-xxx-xxx"
     },
