@@ -40,9 +40,9 @@
 # File `config.env`
 
 ```env
-IP=192.168.178.254 # ip address 
+IP=192.168.178.254 
 ID=254 # container id
-HOSTNAME=config # e. g. reverse proxy mapping
+HOSTNAME=config # e.g. reverse proxy
 CORES=4
 MEMORY=6144
 SWAP=1024
