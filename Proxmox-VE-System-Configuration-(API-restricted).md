@@ -1,5 +1,3 @@
-
-
 ## Recommended Configuration
 The following commands and configurations are recommended:
 
@@ -18,7 +16,8 @@ apt install systemd-timesyncd -y && timedatectl set-ntp true
 ```
 
 ## Optional Configuration 
-The following commands and configurations are optional
+The following commands and configurations are optional:
+
 ```bash
 # Create mount point for ext. disk
 mkdir -p /mnt/...
