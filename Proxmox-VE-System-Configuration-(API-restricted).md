@@ -1,11 +1,4 @@
-## Required Configuration
-The following commands and configurations are required:
 
-```bash
-# 1. Enable 'local' storage for container content (**or change storage**)
-# 2. Download Debian LXC template (**or change in base/default.yml**)
-pveam download local debian-12-standard_12.7-1_amd64.tar.zst && pveam update
-```
 
 ## Recommended Configuration
 The following commands and configurations are recommended:
@@ -25,21 +18,9 @@ apt install systemd-timesyncd -y && timedatectl set-ntp true
 ```
 
 ## Optional Configuration 
-The following commands and configurations are optional, used in development accordingly:
+The following commands and configurations are optional
 ```bash
-# 1. Creat passthrough mappings
-mkdir -p /etc/pve/virtual-guest/mapping
-echo 'host-device: /dev/serial/by-...' > /etc/pve/virtual-guest/mapping/....conf
-
-# 2. Add mapping permission
-pveum role add Mapping.Use -privs 'Mapping.Use'
-pveum user token add root@pam git
-pveum aclmod / --token 'root@pam!git' --role Mapping.Use
-
-# 3. Install packages for exfat
-apt install -y exfatprogs exfat-fuse
-
-# 4. Create mount point for external
+# Create mount point for ext. disk
 mkdir -p /mnt/...
 ```
 
@@ -47,4 +28,12 @@ mkdir -p /mnt/...
 
 ```fstab
 UUID=... /mnt/... exfat noauto,x-systemd.automount,x-systemd.idle-timeout=600,x-systemd.device-timeout=30,noatime,flush,uid=100000,gid=100000,dmask=027,fmask=137,nofail 0 0
+```
+
+## Token Based Configuration 
+The following commands and configurations are required without root user:
+
+```bash
+# Download Debian LXC template (**or change in base/default.yml**)
+pveam download local debian-12-standard_12.7-1_amd64.tar.zst && pveam update
 ```
