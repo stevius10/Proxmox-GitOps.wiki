@@ -41,17 +41,18 @@
 
 ```env
 IP=192.168.178.254 
-ID=254 # container id
+ID=254
 HOSTNAME=config # e.g. reverse proxy
 CORES=4
 MEMORY=6144
 SWAP=1024
 DISK=<storage>:16 # see 1)
-MOUNT=/mnt/<bind-mount>:/share/<dst> # e. g. ext. disk for network share, see 2)
+MOUNT=/mnt/<bind-mount>:/share/<dst> # see 2)
 BOOT=yes
 ```
 
 1. Local LVM storage (min. disk content)
 2. Mounts if compatible with [authentication](#recommended) (min. iso,backup,rootdir content)
   - Mounts, Device Passthrough (see `libs/bridge`) and network mounts given the  `config` share (`share: true` and _share_ cookbook)
+  - e. g. ext. disk for network share
   - See `base/roles/container/create.yml`
