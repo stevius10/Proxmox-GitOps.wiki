@@ -54,5 +54,5 @@ BOOT=yes
 1. Local LVM storage (min. disk content)
 2. Mounts if compatible with [authentication](#recommended) (min. iso,backup,rootdir content)
   - Mounts, Device Passthrough (see `libs/bridge`) and network mounts given the  `config` share (`share: true` and _share_ cookbook)
-  - e. g. ext. disk for network share
+    - e. g. ext. disk for network share
   - See `base/roles/container/create.yml`
