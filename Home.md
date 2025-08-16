@@ -32,7 +32,7 @@ UUID=... /mnt/... exfat noauto,x-systemd.automount,x-systemd.idle-timeout=600,x-
 ```
 
 ## Token Based Configuration 
-The following commands and configurations are required without root user:
+The following commands and configurations are required without root user authentication:
 
 ```bash
 # Download Debian LXC template (**or change in base/default.yml**)
