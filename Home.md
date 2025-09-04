@@ -18,6 +18,8 @@ apt install systemd-timesyncd -y && timedatectl set-ntp true
 ```
 
 ## Token Based Configuration (_deprecated_)
+![image](https://github.com/user-attachments/assets/13deb309-2115-4c0d-8ab1-df487402abaf)
+
 The following commands and configurations are required without root user authentication:
 
 **Download Debian LXC template** (or [change](https://github.com/stevius10/Proxmox-GitOps/blob/develop/base/default.yml#L6))
