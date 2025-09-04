@@ -1,5 +1,7 @@
 # Proxmox VE Host Configuration 
 
+![image](https://github.com/user-attachments/assets/170994ce-f34a-45fa-b230-4df4db8400be)
+
 ## Recommended Configuration
 The following commands and configurations are recommended:
 
