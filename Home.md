@@ -25,9 +25,9 @@ The following commands and configurations are required without root user authent
 
 **Download Debian LXC template** (or [change](https://github.com/stevius10/Proxmox-GitOps/blob/develop/base/default.yml#L6))
 ```bash
-pveam download local debian-13-standard_13.1-1_amd64.tar.zst && pveam update # v1.2 and above
+pveam download local debian-13-standard_13.1-1_amd64.tar.zst && pveam update # v1.1-3 + 
 
-pveam download local debian-12-standard_12.7-1_amd64.tar.zst && pveam update # v1.1
+pveam download local debian-12-standard_12.7-1_amd64.tar.zst && pveam update # v1.1-2
 
 ```
 <br>
