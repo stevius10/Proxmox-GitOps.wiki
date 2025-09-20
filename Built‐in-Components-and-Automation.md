@@ -5,9 +5,12 @@ The system includes built-in components and automation for continuous operation 
 Several container definitions are provided out-of-the-box as examples, illustrating common infrastructure services and extension points:
 
 - `libs/broker` – A container running an MQTT broker (Eclipse Mosquitto) for IoT messaging. On deployment, it auto-configures a user (from the global credentials) and publishes its broker URI as an environment variable (broker) for other containers to consume. The broker persists message data and logs under /app/broker.
--`libs/bridge` - A Zigbee IoT bridge container for Zigbee2MQTT. It installs the Zigbee2MQTT service (using Node.js and pnpm), bridging a Zigbee network to the MQTT broker. The Zigbee coordinator USB device is passed into the container via the MOUNT setting. The container automatically reloads configuration and restores data from snapshots if present.
-- `libs/assistant` – A home automation container (Home Assistant core). It installs Home Assistant in an isolated Python virtual environment and sets up an optional web file editor (Configurator). The container is configured to restore its data directory from the latest snapshot on startup, preserving configuration between updates. 
+
+- `libs/bridge` - A Zigbee IoT bridge container for Zigbee2MQTT. It installs the Zigbee2MQTT service (using Node.js and pnpm), bridging a Zigbee network to the MQTT broker. The Zigbee coordinator USB device is passed into the container via the MOUNT setting. The container automatically reloads configuration and restores data from snapshots if present.
+
+- `libs/assistant` – Installs Home Assistant in an isolated Python virtual environment and sets up an optional web file editor (Configurator). The container is configured to restore its data directory from the latest snapshot on startup, preserving configuration between updates. 
 - `libs/share` – A network file share container (Samba). It creates a Samba share at /share, accessible with the same global credentials (added as a Samba user). Other containers can mount this share for persistent storage by setting their MOUNT=share. When a container’s MOUNT is set to include share, the deployment pipeline automatically treats it as a CIFS mount and ensures the container is run in a privileged mode to allow mounting.
+
 - `libs/proxy` – A reverse proxy container (Caddy) that dynamically maps container hostnames to their IP addresses. It queries Proxmox for all LXC instances and generates a Caddy configuration to forward <container>.lan requests to the respective container’s IP. Logging is enabled per host under /app/proxy/logs.
 
 ### Monitoring Tasks
