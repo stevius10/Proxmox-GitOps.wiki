@@ -13,7 +13,7 @@
 
   "login": "steven",
   "password": "generic",
-  "email": "proxmox@git.ops",
+  "email": "steven@gitops.pm",
 
 }
 ```
@@ -32,7 +32,7 @@
 
   "login": "steven",
   "password": "generic",
-  "email": "proxmox@git.ops",
+  "email": "steven@gitops.pm",
 
 }
 ```
@@ -42,7 +42,6 @@
 ```env
 IP=192.168.178.254 
 ID=254
-HOSTNAME=config # e.g. reverse proxy
 CORES=4
 MEMORY=6144
 SWAP=1024
