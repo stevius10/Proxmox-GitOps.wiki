@@ -4,7 +4,8 @@ State is managed externally and applied during convergence.
 
 ### Local `share` bootstrap
 
-Bootstrap and runtime state is located in `local/share`. This provides initial configuration that is inherited. The system references this as the single source of truth for the target container state.
+`/share` is initially bootstrapped from the files located in `local/share` and will be inherited. 
+
 
 
 ### Host Resilience
@@ -18,4 +19,4 @@ If a host fails, a new one can be provisioned. By mounting the same external sha
 The `/share` directory is the shared mount point for persistent state. 
 
 -   `/share/.ssh`: Contains SSH keys that persist a container's identity across recreations. The `base` role automatically manages keys in this directory.
--   `/share/snapshots`: The default location for container snapshots, managed by the `Utils.snapshot` library. 
+-   `/share/snapshots`: The default location for container snapshots, managed by the `Utils.snapshot` library (`/config/libraries/utils.rb`). 
