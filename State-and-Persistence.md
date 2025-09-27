@@ -2,7 +2,7 @@ The system is intended to treat containers as replaceable stateless units.
 
 State is managed externally and applied during convergence.
 
-## `local/share` 
+## Local `share` bootstrap
 
 Bootstrap and runtime state is located in `local/share`. This provides initial configuration that is inherited. The system references this as the single source of truth for the target container state.
 
