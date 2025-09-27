@@ -13,7 +13,7 @@ To make the Proxmox host itself disposable, the state can be externalized. The `
 
 If a host fails, a new one can be provisioned. By mounting the same external share and running the bootstrap process once, the entire environment—including all containers, configurations, and relationships—is restored from the persistent state.
 
-### `/share` mount point 
+### `share` mount point 
 
 The `/share` directory is the shared mount point for persistent state. 
 
