@@ -26,12 +26,6 @@ pveam download local debian-13-standard_13.1-1_amd64.tar.zst && pveam update # v
 
 pveam download local debian-12-standard_12.7-1_amd64.tar.zst && pveam update # v1.1-2
 
-```
-<br>
-
-![image](https://github.com/user-attachments/assets/13deb309-2115-4c0d-8ab1-df487402abaf)
-<br>
-
 ***
 
 ## Optional Configuration 
@@ -47,7 +41,3 @@ mkdir -p /mnt/ext # Create mount point
 ```
 UUID=... /mnt/... exfat noauto,x-systemd.automount,x-systemd.idle-timeout=600,x-systemd.device-timeout=30,noatime,uid=100000,gid=100000,dmask=027,fmask=137,nofail 0 0
 ```
-
-***
-
-![image](https://github.com/user-attachments/assets/170994ce-f34a-45fa-b230-4df4db8400be)
