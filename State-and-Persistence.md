@@ -5,7 +5,7 @@ Containers can be treated as replaceable units where state is managed and applie
 
 `/share` is initially bootstrapped from the files located in `local/share` and will be inherited. 
 
-*Important*: For runtime replacement put fixed SSH key files (_{id}_ respectively _{id}_.pub; _id_: container‘s mapping to PVE set in `config.env`) to `local/share/.ssh` (or copy automatically created keys from `/share/.ssh`; permissions from within ´config´ container will be required) so Proxmox-GitOps will use instead of generating them. 
+*Important*: For runtime replacement put fixed SSH key files (_{id}_ respectively _{id}_.pub; _id_: container‘s mapping to PVE set in `config.env`) to `local/share/.ssh` (or copy automatically created keys from `/share/.ssh`; permissions from within `config` container will be required) so Proxmox-GitOps will use instead of generating them. 
 
 ### Network `share`
 
