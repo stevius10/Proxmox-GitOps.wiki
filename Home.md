@@ -1,11 +1,3 @@
-# Scope
-
-Maybe the following could give you a hint if this system is what you are looking for:
-
-> If you have never asked how two services (e.g. `homeassistant` and `mqtt` message broker) could find each other - in a scenario, where they don‘t know about each other - if this was never a question in your context - this project most likely is not what you are looking for.
-
-***
-
 # Proxmox VE Host Configuration 
 
 
@@ -49,3 +41,11 @@ mkdir -p /mnt/ext # Create mount point
 ```
 UUID=... /mnt/... exfat noauto,x-systemd.automount,x-systemd.idle-timeout=600,x-systemd.device-timeout=30,noatime,uid=100000,gid=100000,dmask=027,fmask=137,nofail 0 0
 ```
+
+***
+
+## Scope
+
+Maybe the following could give you a hint if this system is what you are looking for:
+
+> If you have never asked how two services (e.g. `homeassistant` and `mqtt` message broker) could find each other - in a scenario, where they don‘t know about each other - if this was never a question in your context - this project most likely is not what you are looking for.
