@@ -32,9 +32,3 @@ pveam download local debian-12-standard_12.7-1_amd64.tar.zst && pveam update # v
 
 - Mount external example (for `config.env`): `mkdir -p /mnt/ext # /etc/fstab`
   - see [Example Configuration](https://github.com/stevius10/Proxmox-GitOps/wiki/Example-Configuration), [State and Persistence](https://github.com/stevius10/Proxmox-GitOps/wiki/State-and-Persistence)
-
-## Scope
-
-Maybe the following could give you a hint if this system is what you are looking for:
-
-> If you have never asked how two services (e.g. `homeassistant` and `mqtt` message broker) could find each other - in a scenario, where they don‘t know about each other - if this was never a question in your context - this project most likely is not what you are looking for.
