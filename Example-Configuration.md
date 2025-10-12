@@ -1,4 +1,4 @@
-# File: `local/.config.json`
+# File: `local/config.json`
 
 ## Recommended 
 ```json
