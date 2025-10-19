@@ -17,6 +17,6 @@ The network share `/share` is the shared mount point used for persistence.
 
 ### Host independence
 
-To make the Proxmox host itself disposable, the state can be externalized. The `MOUNT` variable in `config.env` allows mapping an external medium (e.g., external hard disk); so `config` container's shared directory can be externalized providing ˋsnapshotsˋ auto-mounted to the container’s `share`. 
+To make the Proxmox host itself disposable, the state can be externalized. The `MOUNT` variable in `config.env` allows mapping an external medium (e.g., external hard disk); so `config` container's shared directory can be externalized providing `snapshots/` auto-mounted to the container’s `share`. 
 
 This can be used to decouple the state from the host. Proxmox VE can be replaced; By mounting the external share and rerun the one-click bootstrap, the entire environment — including container states and configurations are restored from persistent snapshot. 
