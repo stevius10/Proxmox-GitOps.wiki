@@ -1,4 +1,6 @@
-# File: `local/config.json`
+# Configuration File
+
+[`local/config.json`](https://github.com/stevius10/Proxmox-GitOps/blob/develop/local/config.json) or create private `local/config.local.json` (see [.gitignore](https://github.com/stevius10/Proxmox-GitOps/blob/develop/.gitignore#L10))
 
 ## Recommended 
 ```json
@@ -37,7 +39,9 @@
 }
 ```
 
-# File `config.env`
+# Container Configuration File
+
+[`container.env`](https://github.com/stevius10/Proxmox-GitOps/blob/develop/local/container.env) or create private extension  `container.local.env` (see [.gitignore](https://github.com/stevius10/Proxmox-GitOps/blob/develop/.gitignore#L10))
 
 ```env
 IP=192.168.178.254 
