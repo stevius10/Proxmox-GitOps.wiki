@@ -37,6 +37,13 @@
 }
 ```
 
+# Storage Settings (Proxmox VE)
+
+- **Local LVM storage**: Set `content iso,backup,rootdir,content`. 
+- **Background**
+  - `base/roles/container`
+  - `base/roles/mount` 
+
 # Container Configuration File
 
 [`container.env`](https://github.com/stevius10/Proxmox-GitOps/blob/develop/local/container.env) _or separately overwritten in `container.local.env`_
@@ -56,8 +63,3 @@ BOOT="yes"
 - Passthroughs, for example: `MOUNT="/dev/serial/by-id/usb-...-if00-port0"`. 
 - PVE Mappings, for example: `MOUNT="/mnt/ext:/share/files"` to use PVE mapping for externalisation. 
 - Mountpoints, for example: `MOUNT="share"` on container `libs` to use the network share. 
-
-- **Requirements**: Local LVM storage with `disk content` and `iso,backup,rootdir,content`. 
-- **Background**
-  - `base/roles/container`
-  - `base/roles/mount` 
