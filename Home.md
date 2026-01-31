@@ -21,7 +21,7 @@ apt install systemd-timesyncd -y && timedatectl set-ntp true
 
 The following commands and configurations are required without root user authentication:
 
-**Download Debian LXC template** (or [change](https://github.com/stevius10/Proxmox-GitOps/blob/develop/base/default.yml#L6))
+**Download Debian LXC template** (or [change](https://github.com/stevius10/Proxmox-GitOps/blob/develop/globals.json))
 ```bash
 pveam download local debian-13-standard_13.1-1_amd64.tar.zst && pveam update # v1.1-3 + 
 
@@ -30,5 +30,5 @@ pveam download local debian-12-standard_12.7-1_amd64.tar.zst && pveam update # v
 
 ### Optional 
 
-- Mount external example (for `config.env`): `mkdir -p /mnt/ext # /etc/fstab`
+- External can be mounted via container's `config.env`: 
   - see [Example Configuration](https://github.com/stevius10/Proxmox-GitOps/wiki/Example-Configuration), [State and Persistence](https://github.com/stevius10/Proxmox-GitOps/wiki/State-and-Persistence)
