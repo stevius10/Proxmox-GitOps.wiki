@@ -62,4 +62,5 @@ BOOT="yes"
 **Mount:** 
 - Passthroughs, for example: `MOUNT="/dev/serial/by-id/usb-...-if00-port0"`. 
 - PVE Mappings, for example: `MOUNT="/mnt/ext:/share/files"` to use PVE mapping for externalisation. 
+  - e. g. external via `mkdir -p /mnt/ext` on PVE, referenced by `/etc/fstab`. 
 - Mountpoints, for example: `MOUNT="share"` on container `libs` to use the network share. 
