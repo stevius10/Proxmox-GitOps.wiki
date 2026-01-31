@@ -1,52 +1,44 @@
 # Configuration File
 
-* [`local/config.json`](https://github.com/stevius10/Proxmox-GitOps/blob/develop/local/config.json)
+* [`local/config.json`](https://github.com/stevius10/Proxmox-GitOps/blob/develop/local/config.json) (_or `config.local.json`_)
 
 ### Example
 ```json
 {
-
   "proxmox":
     {
-      "host": "192.168.178.100",
-      "user": "root@pam",
+      "host":     "192.168.178.100",
+      "user":     "root@pam",
       "password": "###"
     },
-
-  "login": "steven",
-  "password": "generic"
-
+  "login":    "proxmox",
+  "password": "gitops"
 }
 ```
 
 **Legacy Example**
 ```json
 {
-
   "proxmox":
     {
-      "host": "192.168.178.100",
-      "user": "root@pam",
-      "token": "git", // root@pam!git
+      "host":   "192.168.178.100",
+      "user":   "root@pam",
+      "token":  "git", // root@pam!git
       "secret": "xxx-xxx-xxx-xxx"
     },
-
-  "login": "steven",
-  "password": "generic"
-
+  "login":    "proxmox",
+  "password": "gitops"
 }
 ```
 
 # Proxmox Storage Settings
 
-- **Local LVM storage**: Set `content iso,backup,rootdir,content`. 
-- **Background**
-  - `base/roles/container`
-  - `base/roles/mount` 
+- **Local LVM storage**: `content iso,backup,rootdir,content`. 
+  - see [`base/roles/container`](https://github.com/stevius10/Proxmox-GitOps/tree/develop/base/roles/container), [`base/roles/mount`](https://github.com/stevius10/Proxmox-GitOps/tree/develop/base/roles/mount)
 
 # Container Configuration File
 
-[`container.env`](https://github.com/stevius10/Proxmox-GitOps/blob/develop/container.env) (_or `container.local.env`_)
+* [`container.env`](https://github.com/stevius10/Proxmox-GitOps/blob/develop/container.env) (_or `container.local.env`_)
 
 ```env
 IP="192.168.178.254"
