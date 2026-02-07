@@ -9,9 +9,6 @@ The following commands and configurations are recommended:
 # Apply base system patches and defaults
 bash -c "$(curl -fsSL https://raw.githubusercontent.com/community-scripts/ProxmoxVE/main/tools/pve/post-pve-install.sh)"
 
-# Clean and configure the repository sources
-bash -c "$(curl -fsSL https://raw.githubusercontent.com/community-scripts/ProxmoxVE/main/tools/pve/update-repo.sh)"
-
 # Enable system time synchronization
 apt install systemd-timesyncd -y && timedatectl set-ntp true
 ```
