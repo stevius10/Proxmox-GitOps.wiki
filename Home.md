@@ -27,5 +27,6 @@ pveam download local debian-12-standard_12.7-1_amd64.tar.zst && pveam update # v
 
 ### Optional 
 
+- Example: [Advanced Configuration](https://github.com/stevius10/Proxmox-GitOps-Configuration-Example)
 - External can be mounted via container's `config.env`: 
   - see [Example Configuration](https://github.com/stevius10/Proxmox-GitOps/wiki/Example-Configuration), [State and Persistence](https://github.com/stevius10/Proxmox-GitOps/wiki/State-and-Persistence)
