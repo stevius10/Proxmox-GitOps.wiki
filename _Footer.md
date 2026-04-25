@@ -1,2 +1,1 @@
-[![Static Badge](https://img.shields.io/badge/advanced--configuration-_?style=flat&label=example&color=blue)](https://github.com/stevius10/Proxmox-GitOps-Configuration-Example)
 [![Static Badge](https://img.shields.io/badge/faq--request-_?style=flat&label=issue&color=%23fbca04)](https://github.com/stevius10/Proxmox-GitOps/issues?q=label%3Afaq-request)
