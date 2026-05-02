@@ -6,10 +6,6 @@
 
 ***
 
-![image](https://github.com/user-attachments/assets/d77cfdf3-7b01-4ea8-92b6-ecdc47eed58d)
-
-***
-
 ![image](https://github.com/user-attachments/assets/fc3c87a9-e7e6-4e2d-8684-5fb82564e2f1)
 
 ***
