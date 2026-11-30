@@ -1,36 +1,3 @@
-## Configuration File
-
-* [`local/config.json`](https://github.com/stevius10/Proxmox-GitOps/blob/develop/local/config.json) (_or `config.local.json`_)
-
-### Example
-```json
-{
-  "proxmox":
-    {
-      "host":     "192.168.178.100",
-      "user":     "root@pam",
-      "password": "###"
-    },
-  "login":    "proxmox",
-  "password": "gitops"
-}
-```
-
-### Legacy
-```json
-{
-  "proxmox":
-    {
-      "host":   "192.168.178.100",
-      "user":   "root@pam",
-      "token":  "git", // root@pam!git
-      "secret": "xxx-xxx-xxx-xxx"
-    },
-  "login":    "proxmox",
-  "password": "gitops"
-}
-```
-
 ## Container Configuration File
 
 * [`container.env`](https://github.com/stevius10/Proxmox-GitOps/blob/develop/container.env) (_or `container.local.env`_)
