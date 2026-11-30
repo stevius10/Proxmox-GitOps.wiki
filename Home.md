@@ -13,18 +13,6 @@ bash -c "$(curl -fsSL https://raw.githubusercontent.com/community-scripts/Proxmo
 apt install systemd-timesyncd -y && timedatectl set-ntp true
 ```
 
-#### Token Based Configuration
-> _deprecated_
-
-The following commands and configurations are required without root user authentication:
-
-**Download Debian LXC template** (or [change](https://github.com/stevius10/Proxmox-GitOps/blob/develop/globals.json))
-```bash
-pveam download local debian-13-standard_13.1-1_amd64.tar.zst && pveam update # v1.1-3 + 
-
-pveam download local debian-12-standard_12.7-1_amd64.tar.zst && pveam update # v1.1-2
-```
-
 ### Optional 
 
 - Example: [Advanced Configuration](https://github.com/stevius10/Proxmox-GitOps-Configuration-Example)
