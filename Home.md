@@ -3,7 +3,7 @@
 ### Proxmox VE
 
 #### Recommended Configuration
-The following commands and configurations are recommended:
+The following commands and configurations are recommended in general:
 
 ```bash
 # Apply base system patches and defaults
@@ -15,6 +15,6 @@ apt install systemd-timesyncd -y && timedatectl set-ntp true
 
 ### Optional 
 
-- Example: [Advanced Configuration](https://github.com/stevius10/Proxmox-GitOps-Configuration-Example)
 - External can be mounted via container's `config.env`: 
-  - see [Example Configuration](https://github.com/stevius10/Proxmox-GitOps/wiki/Example-Configuration), [State and Persistence](https://github.com/stevius10/Proxmox-GitOps/wiki/State-and-Persistence)
+  - [State and Persistence](https://github.com/stevius10/Proxmox-GitOps/wiki/State-and-Persistence)
+  - see [Example Configuration](https://github.com/stevius10/Proxmox-GitOps/wiki/Example-Configuration)
