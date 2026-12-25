@@ -5,7 +5,7 @@ Proxmox-GitOps provisions and orchestrates Linux Containers (LXC) on Proxmox VE.
 ## Table of Contents
 
 - [Preparation](#preparation)
-  - [Proxmox VE](#proxmox-ve)x
+  - [Proxmox VE](#proxmox-ve)
   - [Storage Settings](#storage-settings)
 - [Container Configuration](#container-configuration)
 - [Example Configuration](#example-configuration)
@@ -15,7 +15,7 @@ Proxmox-GitOps provisions and orchestrates Linux Containers (LXC) on Proxmox VE.
 
 ## Preparation
 
-### Preparation 
+### Proxmox VE 
 
 Apply base post-install defaults and enable NTP synchronization on the host:
 
