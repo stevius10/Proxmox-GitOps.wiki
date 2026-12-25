@@ -21,4 +21,4 @@ A rebuild may also fetch packages from Debian, Galaxy, GitHub, Python, npm, and 
 
 ---
 
-[Architecture](https://github.com/stevius10/Proxmox-GitOps/wiki/Architecture) · [Previous · 01. Introduction and Goals](https://github.com/stevius10/Proxmox-GitOps/wiki/Architecture-01-Introduction-and-Goals) · [Next · 03. Context and Scope](https://github.com/stevius10/Proxmox-GitOps/wiki/Architecture-03-Context-and-Scope)
+[Architecture](https://github.com/stevius10/Proxmox-GitOps/wiki/Architecture) · [Previous · 01. Introduction and Goals](https://github.com/stevius10/Proxmox-GitOps/wiki/Architecture%E2%80%9001:-Introduction-and-Goals) · [Next · 03. Context and Scope](https://github.com/stevius10/Proxmox-GitOps/wiki/Architecture%E2%80%9003:-Context-and-Scope)
