@@ -14,9 +14,9 @@ The deployment pipeline provisions its own control plane. Initially, Gitea and a
 - [07. Deployment View](https://github.com/stevius10/Proxmox-GitOps/wiki/Architecture%E2%80%9007:-Deployment-View)
 - [08. Crosscutting Concepts](https://github.com/stevius10/Proxmox-GitOps/wiki/Architecture%E2%80%9008:-Crosscutting-Concepts)
 - [09. Architecture Decisions](https://github.com/stevius10/Proxmox-GitOps/wiki/Architecture%E2%80%9009:-Architecture-Decisions)
-- [10. Quality Requirements](https://github.com/stevius10/Proxmox-GitOps/wiki/Architecture%E2%80%90010:-Quality-Requirements)
-- [11. Risks and Technical Debt](https://github.com/stevius10/Proxmox-GitOps/wiki/Architecture%E2%80%90011:-Risks-and-Technical-Debt)
-- [12. Glossary](https://github.com/stevius10/Proxmox-GitOps/wiki/Architecture-12-Glossary)
+- [10. Quality Requirements](https://github.com/stevius10/Proxmox-GitOps/wiki/Architecture%E2%80%9010:-Quality-Requirements)
+- [11. Risks and Technical Debt](https://github.com/stevius10/Proxmox-GitOps/wiki/Architecture%E2%80%9011:-Risks-and-Technical-Debt)
+- [12. Glossary](https://github.com/stevius10/Proxmox-GitOps/wiki/Architecture%E2%80%9012:-Glossary)
 
 ### Appendices
 
