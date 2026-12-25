@@ -32,4 +32,4 @@ Pushes, workflow dispatches, and scheduled tasks trigger work. The health task r
 
 ---
 
-[Architecture](https://github.com/stevius10/Proxmox-GitOps/wiki/Architecture) · [Previous · 03. Context and Scope](https://github.com/stevius10/Proxmox-GitOps/wiki/Architecture-03-Context-and-Scope) · [Next · 05. Building Block View](https://github.com/stevius10/Proxmox-GitOps/wiki/Architecture-05-Building-Block-View)
+[Architecture](https://github.com/stevius10/Proxmox-GitOps/wiki/Architecture) · [Previous · 03. Context and Scope](https://github.com/stevius10/Proxmox-GitOps/wiki/Architecture%E2%80%9003:-Context-and-Scope) · [Next · 05. Building Block View](https://github.com/stevius10/Proxmox-GitOps/wiki/Architecture%E2%80%9005:-Building-Block-View)
