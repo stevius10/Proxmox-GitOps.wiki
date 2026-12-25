@@ -55,4 +55,4 @@ When the generator reaches the root, [modules.rb](https://github.com/stevius10/P
 
 ---
 
-[Architecture](https://github.com/stevius10/Proxmox-GitOps/wiki/Architecture) · [Previous · 04. Solution Strategy](https://github.com/stevius10/Proxmox-GitOps/wiki/Architecture-04-Solution-Strategy) · [Next · 06. Runtime View](https://github.com/stevius10/Proxmox-GitOps/wiki/Architecture-06-Runtime-View)
+[Architecture](https://github.com/stevius10/Proxmox-GitOps/wiki/Architecture) · [Previous · 04. Solution Strategy](https://github.com/stevius10/Proxmox-GitOps/wiki/Architecture%E2%80%9004:-Solution-Strategy) · [Next · 06. Runtime View](https://github.com/stevius10/Proxmox-GitOps/wiki/Architecture%E2%80%9006:-Runtime-View)
