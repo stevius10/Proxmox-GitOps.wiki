@@ -96,7 +96,7 @@ The [task generator](https://github.com/stevius10/Proxmox-GitOps/blob/bc4a3324ac
 | [health](https://github.com/stevius10/Proxmox-GitOps/blob/bc4a3324ac6e2bfd424777a07c442a5f3ec3e105/tasks/health/default.rb) | `0 */3 * * *` | Every three hours, read the node inventory, check each running guest's service over SSH, and publish status, IP, and a PVE link in Gitea. |
 | [update](https://github.com/stevius10/Proxmox-GitOps/blob/bc4a3324ac6e2bfd424777a07c442a5f3ec3e105/tasks/update/default.rb) | `0 0 * * 0` | At midnight on Sunday, start APT maintenance in the background. Schedule a reboot 30 minutes later if the guest requests one. |
 
-The scheduler's time zone determines execution times. Both tasks enumerate the configured node's entire LXC inventory. [B. Operations and Recovery](https://github.com/stevius10/Proxmox-GitOps/wiki/Architecture-B-Operations-and-Recovery) covers target selection and completion checks.
+The scheduler's time zone determines execution times. Both tasks enumerate the configured node's entire LXC inventory.
 
 ## 6.6 Local Execution Modes
 
