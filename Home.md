@@ -12,7 +12,6 @@ Proxmox-GitOps provisions and orchestrates Linux Containers (LXC) on Proxmox VE.
   - [Mounts and Mappings](#mounts-and-mappings)
 - [State and Persistence](#state-and-persistence)
   - [Host Independence](#host-independence)
-- [Screenshots](#screenshots)
 
 ## Preparation
 
@@ -82,17 +81,3 @@ UUID=*** /mnt/ext exfat defaults,noatime,nofail 0 0
 ```
 
 If the host is replaced, mounting the external share and rerunning the bootstrap restores the environment and container state from persistent snapshots.
-
-***
-
-## Screenshots
-
-<img src="https://github.com/user-attachments/assets/8b998362-c8f9-4840-9f42-9df3ceb92451" alt="Screenshot 1" height="400" />
-
-<img src="https://github.com/user-attachments/assets/1ae18a13-4030-4faf-85bb-ac5b51908250" alt="Screenshot 2" height="400" />
-
-<img src="https://github.com/user-attachments/assets/fc3c87a9-e7e6-4e2d-8684-5fb82564e2f1" alt="Screenshot 3" height="400" />
-
-<img src="https://github.com/user-attachments/assets/b5e9f06c-4b60-4487-a502-f3db52c0bd35" alt="Screenshot 4" height="400" />
-
-<img src="https://github.com/user-attachments/assets/d18b7997-d9ac-48d3-a02b-04f04e5efcc8" alt="Screenshot 5" height="400" />
