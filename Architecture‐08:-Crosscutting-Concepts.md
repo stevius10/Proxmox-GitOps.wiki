@@ -49,4 +49,4 @@ The [Ruby helpers](https://github.com/stevius10/Proxmox-GitOps/blob/bc4a3324ac6e
 
 ---
 
-[Architecture](https://github.com/stevius10/Proxmox-GitOps/wiki/Architecture) · [Previous · 07. Deployment View](https://github.com/stevius10/Proxmox-GitOps/wiki/Architecture-07-Deployment-View) · [Next · 09. Architecture Decisions](https://github.com/stevius10/Proxmox-GitOps/wiki/Architecture-09-Architecture-Decisions)
+[Architecture](https://github.com/stevius10/Proxmox-GitOps/wiki/Architecture) · [Previous · 07. Deployment View](https://github.com/stevius10/Proxmox-GitOps/wiki/Architecture%E2%80%9007:-Deployment-View) · [Next · 09. Architecture Decisions](https://github.com/stevius10/Proxmox-GitOps/wiki/Architecture%E2%80%9009:-Architecture-Decisions)
