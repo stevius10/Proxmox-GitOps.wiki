@@ -110,4 +110,4 @@ The script also checks for existing `IP` and `ID` environment variables when sel
 
 ---
 
-[Architecture](https://github.com/stevius10/Proxmox-GitOps/wiki/Architecture) · [Previous · 05. Building Block View](https://github.com/stevius10/Proxmox-GitOps/wiki/Architecture-05-Building-Block-View) · [Next · 07. Deployment View](https://github.com/stevius10/Proxmox-GitOps/wiki/Architecture-07-Deployment-View)
+[Architecture](https://github.com/stevius10/Proxmox-GitOps/wiki/Architecture) · [Previous · 05. Building Block View](https://github.com/stevius10/Proxmox-GitOps/wiki/Architecture%E2%80%9005:-Building-Block-View) · [Next · 07. Deployment View](https://github.com/stevius10/Proxmox-GitOps/wiki/Architecture%E2%80%9007:-Deployment-View)
