@@ -23,8 +23,8 @@ The same definition supports individual deployments and a complete rebuild. For 
 | 3 | Reproducibility | A deployment must be traceable to its source revisions, effective configuration, and dependencies. |
 | 4 | Extensibility | Additional applications should reuse the existing roles, libraries, and workflows. |
 
-The priorities reflect the impact of container replacement and shared infrastructure. [10. Quality Requirements](https://github.com/stevius10/Proxmox-GitOps/wiki/Architecture-10-Quality-Requirements) defines the corresponding acceptance scenarios.
+The priorities reflect the impact of container replacement and shared infrastructure. [10. Quality Requirements](https://github.com/stevius10/Proxmox-GitOps/wiki/Architecture%E2%80%9010:-Quality-Requirements) defines the corresponding acceptance scenarios.
 
 ---
 
-[Architecture](https://github.com/stevius10/Proxmox-GitOps/wiki/Architecture) · [Next · 02. Architecture Constraints](https://github.com/stevius10/Proxmox-GitOps/wiki/Architecture-02-Architecture-Constraints)
+[Architecture](https://github.com/stevius10/Proxmox-GitOps/wiki/Architecture) · [Next · 02. Architecture Constraints](https://github.com/stevius10/Proxmox-GitOps/wiki/Architecture%E2%80%9002:-Architecture-Constraints)
