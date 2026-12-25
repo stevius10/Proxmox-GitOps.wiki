@@ -49,4 +49,5 @@ Guest replacement, device access, Samba mounts, and recovery require additional 
 
 ---
 
-[Architecture](https://github.com/stevius10/Proxmox-GitOps/wiki/Architecture) · [Previous · 09. Architecture Decisions](https://github.com/stevius10/Proxmox-GitOps/wiki/Architecture-09-Architecture-Decisions) · [Next · 11. Risks and Technical Debt](https://github.com/stevius10/Proxmox-GitOps/wiki/Architecture-11-Risks-and-Technical-Debt)
+[Architecture](https://github.com/stevius10/Proxmox-GitOps/wiki/Architecture) · [Previous · 09. Architecture Decisions](https://github.com/stevius10/Proxmox-GitOps/wiki/Architecture%E2%80%9009:-Architecture-Decisions)
+
