@@ -21,7 +21,7 @@ Gitea terminates Git over SSH on port 2222. The guest SSH daemon accepts provisi
 
 ## 3.3 Trust Boundaries
 
-A change to a workflow, recipe, or sourced environment file can execute code with infrastructure access. Repository write access therefore affects the security of the Proxmox environment. [11. Risks and Technical Debt](https://github.com/stevius10/Proxmox-GitOps/wiki/Architecture%E2%80%90011:-Risks-and-Technical-Debt) covers transport security, host verification, and access control.
+A change to a workflow, recipe, or sourced environment file can execute code with infrastructure access. Repository write access therefore affects the security of the Proxmox environment.
 
 Sources · [Gitea settings](https://github.com/stevius10/Proxmox-GitOps/blob/bc4a3324ac6e2bfd424777a07c442a5f3ec3e105/config/templates/git_app.ini.erb) · [PVE and SSH helpers](https://github.com/stevius10/Proxmox-GitOps/blob/bc4a3324ac6e2bfd424777a07c442a5f3ec3e105/config/libraries/utils.rb) · [CIFS unit](https://github.com/stevius10/Proxmox-GitOps/blob/bc4a3324ac6e2bfd424777a07c442a5f3ec3e105/base/roles/mount/templates/share.service.j2)
 
