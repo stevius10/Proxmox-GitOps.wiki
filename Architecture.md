@@ -15,12 +15,8 @@ The deployment pipeline provisions its own control plane. Initially, Gitea and a
 - [08. Crosscutting Concepts](https://github.com/stevius10/Proxmox-GitOps/wiki/Architecture%E2%80%9008:-Crosscutting-Concepts)
 - [09. Architecture Decisions](https://github.com/stevius10/Proxmox-GitOps/wiki/Architecture%E2%80%9009:-Architecture-Decisions)
 - [10. Quality Requirements](https://github.com/stevius10/Proxmox-GitOps/wiki/Architecture%E2%80%9010:-Quality-Requirements)
-- [11. Risks and Technical Debt](https://github.com/stevius10/Proxmox-GitOps/wiki/Architecture%E2%80%9011:-Risks-and-Technical-Debt)
-- [12. Glossary](https://github.com/stevius10/Proxmox-GitOps/wiki/Architecture%E2%80%9012:-Glossary)
 
 ### Appendices
 
 - [A. Configuration Reference](https://github.com/stevius10/Proxmox-GitOps/wiki/Architecture%E2%80%90A:-Configuration-Reference)
-- [B. Operations and Recovery](https://github.com/stevius10/Proxmox-GitOps/wiki/Architecture%E2%80%90B:-Operations-and-Recovery)
-- [C. Applications and Extension](https://github.com/stevius10/Proxmox-GitOps/wiki/Architecture%E2%80%90C:-Applications-and-Extension)
-- [D. Source File Index](https://github.com/stevius10/Proxmox-GitOps/wiki/Architecture%E2%80%90D:-Source-File-Index)
+- [B. Source File Index](https://github.com/stevius10/Proxmox-GitOps/wiki/Architecture%E2%80%90B:-Index)
