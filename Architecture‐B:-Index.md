@@ -174,4 +174,5 @@ The following index covers all 115 tracked files in [revision `bc4a332`](https:/
 
 ---
 
-[Architecture](https://github.com/stevius10/Proxmox-GitOps/wiki/Architecture) · [Previous · C. Applications and Extension](https://github.com/stevius10/Proxmox-GitOps/wiki/Architecture-C-Applications-and-Extension)
+[Architecture](https://github.com/stevius10/Proxmox-GitOps/wiki/Architecture) · [Previous · A. Configuration Reference](https://github.com/stevius10/Proxmox-GitOps/wiki/Architecture%E2%80%90A:-Configuration-Reference)
+
