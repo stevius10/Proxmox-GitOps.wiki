@@ -27,4 +27,4 @@ Sources · [Gitea settings](https://github.com/stevius10/Proxmox-GitOps/blob/bc4
 
 ---
 
-[Architecture](https://github.com/stevius10/Proxmox-GitOps/wiki/Architecture) · [Previous · 02. Architecture Constraints](https://github.com/stevius10/Proxmox-GitOps/wiki/Architecture-02-Architecture-Constraints) · [Next · 04. Solution Strategy](https://github.com/stevius10/Proxmox-GitOps/wiki/Architecture-04-Solution-Strategy)
+[Architecture](https://github.com/stevius10/Proxmox-GitOps/wiki/Architecture) · [Previous · 02. Architecture Constraints](https://github.com/stevius10/Proxmox-GitOps/wiki/Architecture%E2%80%9002:-Architecture-Constraints) · [Next · 04. Solution Strategy](https://github.com/stevius10/Proxmox-GitOps/wiki/Architecture%E2%80%9004:-Solution-Strategy)
