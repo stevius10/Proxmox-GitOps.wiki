@@ -71,4 +71,4 @@ Both files select `zstack` for `LIBS_BRIDGE_ADAPTER`. The default `LIBS_BRIDGE_S
 
 ---
 
-[Architecture](https://github.com/stevius10/Proxmox-GitOps/wiki/Architecture) · [Previous · 12. Glossary](https://github.com/stevius10/Proxmox-GitOps/wiki/Architecture-12-Glossary) · [Next · B. Operations and Recovery](https://github.com/stevius10/Proxmox-GitOps/wiki/Architecture-B-Operations-and-Recovery)
+[Architecture](https://github.com/stevius10/Proxmox-GitOps/wiki/Architecture) · [Next · B. Index](https://github.com/stevius10/Proxmox-GitOps/wiki/Architecture%E2%80%90B:-Index)
