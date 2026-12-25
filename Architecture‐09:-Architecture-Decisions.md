@@ -60,4 +60,4 @@ The following records document the design described in the [README](https://gith
 
 ---
 
-[Architecture](https://github.com/stevius10/Proxmox-GitOps/wiki/Architecture) · [Previous · 08. Crosscutting Concepts](https://github.com/stevius10/Proxmox-GitOps/wiki/Architecture-08-Crosscutting-Concepts) · [Next · 10. Quality Requirements](https://github.com/stevius10/Proxmox-GitOps/wiki/Architecture-10-Quality-Requirements)
+[Architecture](https://github.com/stevius10/Proxmox-GitOps/wiki/Architecture) · [Previous · 08. Crosscutting Concepts](https://github.com/stevius10/Proxmox-GitOps/wiki/Architecture%E2%80%9008:-Crosscutting-Concepts) · [Next · 10. Quality Requirements](https://github.com/stevius10/Proxmox-GitOps/wiki/Architecture%E2%80%9010:-Quality-Requirements)
