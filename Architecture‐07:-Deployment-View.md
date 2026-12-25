@@ -63,4 +63,4 @@ Sources · [Bootstrap script](https://github.com/stevius10/Proxmox-GitOps/blob/b
 
 ---
 
-[Architecture](https://github.com/stevius10/Proxmox-GitOps/wiki/Architecture) · [Previous · 06. Runtime View](https://github.com/stevius10/Proxmox-GitOps/wiki/Architecture-06-Runtime-View) · [Next · 08. Crosscutting Concepts](https://github.com/stevius10/Proxmox-GitOps/wiki/Architecture-08-Crosscutting-Concepts)
+[Architecture](https://github.com/stevius10/Proxmox-GitOps/wiki/Architecture) · [Previous · 06. Runtime View](https://github.com/stevius10/Proxmox-GitOps/wiki/Architecture%E2%80%9006:-Runtime-View) · [Next · 08. Crosscutting Concepts](https://github.com/stevius10/Proxmox-GitOps/wiki/Architecture%E2%80%9008:-Crosscutting-Concepts)
