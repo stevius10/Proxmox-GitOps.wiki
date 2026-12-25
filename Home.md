@@ -1,20 +1,90 @@
-## Host
+# Proxmox-GitOps
+
+Proxmox-GitOps provisions and orchestrates Linux Containers (LXC) on Proxmox VE using a self-contained GitOps workflow. For the full architectural reference, see [Architecture](Architecture).
+
+## Host Setup
 
 ### Proxmox VE
 
-#### Recommended Configuration
-The following commands and configurations are recommended in general:
+Apply base post-install defaults and enable NTP synchronization on the host:
 
 ```bash
 # Apply base system patches and defaults
-bash -c "$(curl -fsSL https://raw.githubusercontent.com/community-scripts/ProxmoxVE/main/tools/pve/post-pve-install.sh)"
+bash -c "$(curl -fsSL [https://raw.githubusercontent.com/community-scripts/ProxmoxVE/main/tools/pve/post-pve-install.sh](https://raw.githubusercontent.com/community-scripts/ProxmoxVE/main/tools/pve/post-pve-install.sh))"
 
 # Enable system time synchronization
 apt install systemd-timesyncd -y && timedatectl set-ntp true
 ```
 
-### Optional 
+### Storage Settings
 
-- External can be mounted via container's `config.env`: 
-  - [State and Persistence](https://github.com/stevius10/Proxmox-GitOps/wiki/State-and-Persistence)
-  - see [Example Configuration](https://github.com/stevius10/Proxmox-GitOps/wiki/Example-Configuration)
+- **Local LVM storage**: Configure content types on `local-lvm` (for example, `iso`, `backup`, `rootdir`, and container storage; verify the duplicate `content` entry in your draft against your node config).
+- **Reference roles**: [`base/roles/container`](https://github.com/stevius10/Proxmox-GitOps/tree/develop/base/roles/container), [`base/roles/mount`](https://github.com/stevius10/Proxmox-GitOps/tree/develop/base/roles/mount).
+
+## Container Configuration
+
+Define guest resources in [`container.env`](https://github.com/stevius10/Proxmox-GitOps/blob/develop/container.env) (or local overrides in `container.local.env`):
+
+```env
+IP="192.168.178.254"
+ID="100"
+CORES="4"
+MEMORY="6144"
+SWAP="1024"
+DISK="local-lvm:16"
+MOUNT=""
+BOOT="yes"
+```
+
+### Mounts and Mappings
+
+| Type | Example | Notes |
+|---|---|---|
+| PVE mappings | `MOUNT="/mnt/ext:/share/files"` | Externalize storage; create `/mnt/ext` on PVE and configure `/etc/fstab` first. |
+| Device passthrough | `MOUNT="/dev/serial/by-id/usb-...-if00-port0"` | Pass a host serial or USB device directly into the guest. |
+| Mountpoints | `MOUNT="share"` | Mount the `config` container's shared directory (e.g., on `libs`). |
+
+## State and Persistence
+
+Containers are treated as replaceable units whose state is converged during deployments.
+
+- **Local share**: `/share` is initially bootstrapped from `./local/share/` and inherited.
+- **Network share**: `/share` on the `config` container provides shared persistence across recreations.
+  - `/share/.keys`: SSH keys preserving container identity across rebuilds (managed automatically by the `base` role).
+  - `/share/snapshots`: Default snapshot location managed by `Utils.snapshot` (`/config/libraries/utils.rb`).
+
+### Host Independence
+
+To decouple persistent state from the Proxmox VE host, externalize the `config` container's shared directory via `MOUNT` in `container.env` (or `container.local.env`):
+
+```env
+MOUNT="/mnt/ext:/share/files"
+```
+
+Mount the external volume on Proxmox VE before bootstrapping, for example in `/etc/fstab`:
+
+```fstab
+UUID=*** /mnt/ext exfat defaults,noatime,nofail 0 0
+```
+
+If the host is replaced, mounting the external share and rerunning the bootstrap restores the environment and container state from persistent snapshots.
+
+## Screenshots
+
+![image](https://github.com/user-attachments/assets/8b998362-c8f9-4840-9f42-9df3ceb92451)
+
+***
+
+![image](https://github.com/user-attachments/assets/1ae18a13-4030-4faf-85bb-ac5b51908250)
+
+***
+
+![image](https://github.com/user-attachments/assets/fc3c87a9-e7e6-4e2d-8684-5fb82564e2f1)
+
+***
+
+![image](https://github.com/user-attachments/assets/b5e9f06c-4b60-4487-a502-f3db52c0bd35)
+
+***
+
+![image](https://github.com/user-attachments/assets/d18b7997-d9ac-48d3-a02b-f3db52c0bd35)
